@@ -1,0 +1,43 @@
+*,
+html {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: aquamarine;
+  color: rgb(0, 0, 0);
+  text-size-adjust: 90%;
+  padding: 2rem;
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 10px;
+  max-width: 1200px;
+  margin: 20px auto;
+  animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.gallery-item {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid #0e9d85;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
